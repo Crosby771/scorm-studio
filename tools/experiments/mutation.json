@@ -1,0 +1,391 @@
+{
+ "rows": [
+  {
+   "id": "S1",
+   "category": "Структура",
+   "description": "немає imsmanifest.xml",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": true,
+   "levels": [
+    1
+   ]
+  },
+  {
+   "id": "S2",
+   "category": "Структура",
+   "description": "пошкоджений XML маніфесту",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": true,
+   "levels": [
+    1
+   ]
+  },
+  {
+   "id": "S3",
+   "category": "Структура",
+   "description": "немає файла навчального матеріалу (відео)",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": true,
+   "levels": [
+    1
+   ]
+  },
+  {
+   "id": "S4",
+   "category": "Структура",
+   "description": "немає файла плеєра (player.js)",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": true,
+   "levels": [
+    1,
+    3
+   ]
+  },
+  {
+   "id": "S5",
+   "category": "Структура",
+   "description": "небезпечний шлях у архіві (../)",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": true,
+   "levels": [
+    1
+   ]
+  },
+  {
+   "id": "S6",
+   "category": "Структура",
+   "description": "пошкоджений ZIP-архів",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": true,
+   "levels": [
+    1
+   ]
+  },
+  {
+   "id": "S7",
+   "category": "Структура",
+   "description": "посилання на зовнішній ресурс",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": true,
+   "levels": []
+  },
+  {
+   "id": "C1",
+   "category": "Маніфест",
+   "description": "немає версії схеми",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": true,
+   "levels": [
+    2
+   ]
+  },
+  {
+   "id": "C2",
+   "category": "Маніфест",
+   "description": "дубль ідентифікатора ресурсу",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": true,
+   "levels": [
+    2
+   ]
+  },
+  {
+   "id": "C3",
+   "category": "Маніфест",
+   "description": "посилання на неіснуючий ресурс",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": true,
+   "levels": [
+    2
+   ]
+  },
+  {
+   "id": "C4",
+   "category": "Маніфест",
+   "description": "порожня назва навчального елемента",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": true,
+   "levels": [
+    2
+   ]
+  },
+  {
+   "id": "C5",
+   "category": "Маніфест",
+   "description": "некоректний тип ресурсу",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": true,
+   "levels": [
+    2
+   ]
+  },
+  {
+   "id": "C6",
+   "category": "Маніфест",
+   "description": "неіснуюча організація за замовчуванням",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": true,
+   "levels": [
+    2
+   ]
+  },
+  {
+   "id": "C7",
+   "category": "Маніфест",
+   "description": "залежність від неіснуючого ресурсу",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": true,
+   "levels": [
+    1
+   ]
+  },
+  {
+   "id": "C8",
+   "category": "Маніфест",
+   "description": "невідома версія схеми (SCORM 2004)",
+   "profile": "2004",
+   "detected_full": true,
+   "detected_static": true,
+   "levels": [
+    2
+   ]
+  },
+  {
+   "id": "B1",
+   "category": "Поведінка",
+   "description": "немає ініціалізації сеансу з LMS",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": false,
+   "levels": [
+    3
+   ]
+  },
+  {
+   "id": "B2",
+   "category": "Поведінка",
+   "description": "сеанс не завершується (LMSFinish)",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": false,
+   "levels": [
+    3
+   ]
+  },
+  {
+   "id": "B3",
+   "category": "Поведінка",
+   "description": "немає викликів Commit",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": false,
+   "levels": [
+    3
+   ]
+  },
+  {
+   "id": "B4",
+   "category": "Поведінка",
+   "description": "неправильне значення статусу (pass/fail)",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": false,
+   "levels": [
+    3
+   ]
+  },
+  {
+   "id": "B5",
+   "category": "Поведінка",
+   "description": "неправильний формат тривалості сеансу",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": false,
+   "levels": [
+    3
+   ]
+  },
+  {
+   "id": "B6",
+   "category": "Поведінка",
+   "description": "неправильне значення exit",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": false,
+   "levels": [
+    3
+   ]
+  },
+  {
+   "id": "B7",
+   "category": "Поведінка",
+   "description": "переповнення suspend_data (> 4096)",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": false,
+   "levels": [
+    3
+   ]
+  },
+  {
+   "id": "B8",
+   "category": "Поведінка",
+   "description": "кроки не блокуються",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": false,
+   "levels": [
+    3
+   ]
+  },
+  {
+   "id": "B9",
+   "category": "Поведінка",
+   "description": "заняття ніколи не завершується",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": false,
+   "levels": [
+    3
+   ]
+  },
+  {
+   "id": "B10",
+   "category": "Поведінка",
+   "description": "тест ніколи не зараховується",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": false,
+   "levels": [
+    3
+   ]
+  },
+  {
+   "id": "B11",
+   "category": "Поведінка",
+   "description": "прогрес не відновлюється при повторному вході",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": false,
+   "levels": [
+    3
+   ]
+  },
+  {
+   "id": "B12",
+   "category": "Поведінка",
+   "description": "синтаксична помилка в плеєрі",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": false,
+   "levels": [
+    3
+   ]
+  },
+  {
+   "id": "B13",
+   "category": "Поведінка",
+   "description": "сторінка-«переадресатор» без звернень до LMS",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": false,
+   "levels": [
+    3
+   ]
+  },
+  {
+   "id": "B14",
+   "category": "Поведінка",
+   "description": "нечисловий бал",
+   "profile": "1.2",
+   "detected_full": true,
+   "detected_static": false,
+   "levels": [
+    3
+   ]
+  },
+  {
+   "id": "B15",
+   "category": "Поведінка",
+   "description": "бал scaled поза межами −1…1 (SCORM 2004)",
+   "profile": "2004",
+   "detected_full": true,
+   "detected_static": false,
+   "levels": [
+    3
+   ]
+  }
+ ],
+ "summary": {
+  "mutants": 30,
+  "detected_full": 30,
+  "detected_static": 15,
+  "by_category": {
+   "Структура": {
+    "n": 7,
+    "full": 7,
+    "static": 7
+   },
+   "Маніфест": {
+    "n": 8,
+    "full": 8,
+    "static": 8
+   },
+   "Поведінка": {
+    "n": 15,
+    "full": 15,
+    "static": 0
+   }
+  },
+  "correct_packages": 8,
+  "false_positives": 0,
+  "correct_list": [
+   [
+    "відео+PDF+тест (1.2)",
+    true
+   ],
+   [
+    "відео+PDF+тест (2004)",
+    true
+   ],
+   [
+    "PDF (1.2)",
+    true
+   ],
+   [
+    "PDF (2004)",
+    true
+   ],
+   [
+    "відео (1.2)",
+    true
+   ],
+   [
+    "відео (2004)",
+    true
+   ],
+   [
+    "презентація (1.2)",
+    true
+   ],
+   [
+    "презентація (2004)",
+    true
+   ]
+  ]
+ }
+}

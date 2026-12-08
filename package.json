@@ -1,0 +1,1 @@
+{ "name": "scorm-studio", "private": true, "description": "jsdom потрібен для перевірки «проходження в імітованій LMS»", "dependencies": { "jsdom": "^26.0.0" } }

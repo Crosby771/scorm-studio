@@ -1,0 +1,119 @@
+{
+ "video": [
+  {
+   "file": "video_10.mp4",
+   "units": 10,
+   "input_mb": 1.3,
+   "package_mb": 1.31,
+   "cold_mean": 0.01,
+   "cold_sd": 0.0,
+   "warm_mean": 0.0,
+   "warm_sd": 0.0,
+   "check_mean": null,
+   "check_sd": 0.0
+  },
+  {
+   "file": "video_60.mp4",
+   "units": 60,
+   "input_mb": 29.17,
+   "package_mb": 29.19,
+   "cold_mean": 0.14,
+   "cold_sd": 0.08,
+   "warm_mean": 0.07,
+   "warm_sd": 0.05,
+   "check_mean": null,
+   "check_sd": 0.0
+  },
+  {
+   "file": "video_120.mp4",
+   "units": 120,
+   "input_mb": 115.7,
+   "package_mb": 115.72,
+   "cold_mean": 1.19,
+   "cold_sd": 0.87,
+   "warm_mean": 0.15,
+   "warm_sd": 0.01,
+   "check_mean": null,
+   "check_sd": 0.0
+  }
+ ],
+ "pdf": [
+  {
+   "file": "doc_5.pdf",
+   "units": 5,
+   "input_mb": 0.76,
+   "check_ok": true,
+   "package_mb": 0.37,
+   "cold_mean": 0.21,
+   "cold_sd": 0.01,
+   "warm_mean": 0.02,
+   "warm_sd": 0.01,
+   "check_mean": 0.93,
+   "check_sd": 0.1
+  },
+  {
+   "file": "doc_20.pdf",
+   "units": 20,
+   "input_mb": 0.77,
+   "check_ok": true,
+   "package_mb": 1.47,
+   "cold_mean": 0.86,
+   "cold_sd": 0.05,
+   "warm_mean": 0.05,
+   "warm_sd": 0.0,
+   "check_mean": 1.2,
+   "check_sd": 0.34
+  },
+  {
+   "file": "doc_50.pdf",
+   "units": 50,
+   "input_mb": 0.79,
+   "check_ok": true,
+   "package_mb": 2.43,
+   "cold_mean": 1.34,
+   "cold_sd": 0.03,
+   "warm_mean": 0.06,
+   "warm_sd": 0.0,
+   "check_mean": 0.91,
+   "check_sd": 0.03
+  },
+  {
+   "file": "doc_100.pdf",
+   "units": 100,
+   "input_mb": 0.82,
+   "package_mb": 4.8,
+   "cold_mean": 2.82,
+   "cold_sd": 0.08,
+   "warm_mean": 0.15,
+   "warm_sd": 0.01,
+   "check_mean": null,
+   "check_sd": 0.0
+  },
+  {
+   "file": "doc_200.pdf",
+   "units": 200,
+   "input_mb": 0.89,
+   "package_mb": 7.12,
+   "cold_mean": 4.12,
+   "cold_sd": 0.14,
+   "warm_mean": 0.21,
+   "warm_sd": 0.02,
+   "check_mean": null,
+   "check_sd": 0.0
+  }
+ ],
+ "pptx": [
+  {
+   "file": "slides.pptx",
+   "units": 3,
+   "input_mb": 0.03,
+   "package_mb": 0.07,
+   "cold_mean": 1.28,
+   "cold_sd": 0.63,
+   "warm_mean": 0.01,
+   "warm_sd": 0.0,
+   "check_mean": null,
+   "check_sd": 0.0
+  }
+ ]
+}
